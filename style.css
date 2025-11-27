@@ -1,0 +1,132 @@
+/* ---------- GENERAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #ffffff;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: #111;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+header nav a:hover {
+  color: #0f9dff;
+}
+
+/* ---------- HERO SECTION ---------- */
+#hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(145deg, #0f0f0f, #1a1a1a);
+}
+
+#hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+#hero p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #0f9dff;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background: #33b9ff;
+}
+
+/* ---------- PRODUCTS SECTION ---------- */
+#products {
+  padding: 50px 20px;
+}
+
+#products h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+#shopify-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.product-card p {
+  opacity: 0.8;
+}
+
+.product-card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #0f9dff;
+  border: none;
+  color: #000;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.product-card button:hover {
+  background: #33b9ff;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background: #111;
+  border-top: 1px solid #333;
+}
